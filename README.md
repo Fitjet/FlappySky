@@ -13,3 +13,6 @@
 GitHub Actions автоматически собирает APK при push в main или вручную через Actions → Build Android APK → Run workflow.
 
 Готовый APK находится в Artifacts успешного запуска: скачайте FlappySky-debug-apk, распакуйте ZIP и установите app-debug.apk на Android.
+
+
+Сборка настроена; workflow хранится в `.github/workflows/android.yml`.
